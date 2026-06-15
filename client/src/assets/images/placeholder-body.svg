@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="730" viewBox="0 0 730 730" role="img" aria-label="body placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d2dce8"/>
+      <stop offset="1" stop-color="#7f93a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="730" height="730" fill="url(#g)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2">
+    <circle cx="365" cy="335" r="46"/>
+    <path d="M275 435 q90 -80 180 0" />
+  </g>
+  <text x="50%" y="50%" dy="70" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#ffffff" fill-opacity="0.92">body</text>
+  <text x="50%" y="50%" dy="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="2" fill="#ffffff" fill-opacity="0.75">REPLACE · PLACEHOLDER</text>
+</svg>

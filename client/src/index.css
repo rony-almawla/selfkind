@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Global styles for the selfkind recreation.
+ * Light, calm, editorial aesthetic: cream surfaces, slate text,
+ * Playfair Display headings + Montserrat body.
+ */
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --header-h: 5rem;
+  }
+
+  * {
+    @apply border-slate-200;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--header-h);
+  }
+
+  body {
+    @apply bg-cream-100 font-sans text-ink antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-slate-700;
+    text-wrap: balance;
+  }
+
+  /* Visible, consistent focus state for keyboard users */
+  :focus-visible {
+    @apply outline-none ring-2 ring-slate-500 ring-offset-2 ring-offset-cream-100 rounded-sm;
+  }
+
+  ::selection {
+    @apply bg-slate-500/20 text-slate-700;
+  }
+}
+
+@layer components {
+  /* Centered content column matching the reference (~1100px) */
+  .container-px {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8;
+  }
+
+  /* The wide-tracked "skin · mind · body" lockup */
+  .brand-lockup {
+    @apply font-display lowercase tracking-brand text-slate-500;
+  }
+
+  /* Primary pill button (slate) */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm px-6 py-3 text-sm
+      font-medium uppercase tracking-[0.12em] transition-all duration-300 ease-brand
+      focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-slate-500 text-cream-50 hover:bg-slate-600 hover:shadow-soft;
+  }
+  .btn-outline {
+    @apply btn border border-slate-400 bg-transparent text-slate-600 hover:bg-slate-500 hover:text-cream-50;
+  }
+  .btn-ghost {
+    @apply btn text-slate-600 underline-offset-4 hover:text-brand-purple hover:underline;
+  }
+
+  /* Form field base */
+  .field {
+    @apply w-full rounded-sm border border-slate-200 bg-cream-50 px-4 py-3 text-sm text-ink
+      placeholder:text-ink-muted/70 transition-colors duration-200
+      focus:border-slate-400 focus:outline-none focus:ring-2 focus:ring-slate-400/40;
+  }
+  .field-error {
+    @apply border-red-400 focus:border-red-400 focus:ring-red-300/40;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.22em] text-slate-400;
+  }
+}
+
+@layer utilities {
+  /* Fluid editorial type */
+  .text-fluid-hero {
+    font-size: clamp(2.25rem, 6vw, 4rem);
+    line-height: 1.08;
+  }
+  .text-fluid-h2 {
+    font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+    line-height: 1.15;
+  }
+
+  /* Soft calm-blue radial wash used behind hero / decorative areas */
+  .bg-calm-wash {
+    background-image: radial-gradient(
+      ellipse at 50% -10%,
+      rgba(174, 193, 214, 0.35),
+      transparent 60%
+    );
+  }
+}
+
+/* Respect reduced-motion: neutralize animations + transitions */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

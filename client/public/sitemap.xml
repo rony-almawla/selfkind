@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://selfkind.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://selfkind.app/privacy-policy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://selfkind.app/journal/an-introduction-to-selfkind-a-wellness-journey</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://selfkind.app/journal/01-the-microbiome-series-your-gut-microbiome-shapes-your-health</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://selfkind.app/journal/02-the-microbiome-series-gut-bacteria-train-your-immune-system</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</urlset>

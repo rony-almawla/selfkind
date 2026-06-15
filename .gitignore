@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Machine-local editor/agent settings
+.claude/settings.local.json
+
+# Dependencies
+node_modules
+client/node_modules
+server/node_modules
+
+# Builds
+dist
+dist-ssr
+client/dist
+*.local
+
+# Env files (never commit real secrets)
+.env
+.env.*
+!.env.example
+client/.env
+server/.env
+
+# Uploads
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

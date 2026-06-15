@@ -1,0 +1,10 @@
+{
+  "name": "selfkind: Your Wellness Space",
+  "short_name": "selfkind",
+  "description": "A wellness space — skin, mind, body.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9f9f6",
+  "theme_color": "#4a5a6a",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
